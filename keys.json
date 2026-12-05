@@ -18,7 +18,7 @@
     "cmd-p": "mod.open:picker",
     "cmd-shift-p": "app.palette",
     "cmd-shift-e": "mod.open:zed",
-    "cmd-shift-g": "mod.open:gtr",
+    "cmd-shift-g": "mod.open:worktrunk",
     "cmd-shift-f": "mod.open:recherche",
     "cmd-,": "app.settings",
     "cmd-d": "pane.split:right",

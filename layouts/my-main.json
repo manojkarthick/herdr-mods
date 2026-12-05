@@ -103,14 +103,14 @@
               }
             },
             {
-              "id": "gtr",
+              "id": "worktrunk",
               "type": "block",
               "size": {
                 "px": 92
               },
               "window_drag": true,
               "content": {
-                "mod": "gtr"
+                "mod": "worktrunk"
               }
             },
             {

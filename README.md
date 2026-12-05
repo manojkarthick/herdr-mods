@@ -19,16 +19,18 @@ This installs the [third-party mods](#third-party-mods) at their pinned versions
 | `settings.json` | App settings |
 | `keys.json` | Key bindings, including the keys that open the mods |
 | `programs.json` | Default model and effort for the agent CLIs |
-| `layouts/my-main.json` | Main layout. It places `pr-toggle`, `gtr`, `zed` and `recherche` in the tab bar, so install the mods before using it. |
+| `layouts/my-main.json` | Main layout. It places `pr-toggle`, `worktrunk`, `zed` and `recherche` in the tab bar, so install the mods before using it. |
 
 ## Mods
 
 | Mod | What it does |
 | --- | --- |
 | `pr-toggle` | Tab-bar button that shows and hides the `pr-flow` panel |
-| `gtr` | Asks for a branch, runs `git gtr new` from the focused pane's folder and opens a space on the new worktree |
+| `worktrunk` | Asks for a branch, runs `wt new` from the focused pane's folder and opens a space on the new worktree |
 | `zed` | Opens the focused terminal's folder in Zed |
 | `recherche` | Searches past agent sessions through `recherche serve`, previews them and resumes them |
+
+The `worktrunk` mod needs Worktrunk (`wt`) on PATH. It uses a configured `new` alias that forwards its arguments to `wt switch --create`, or calls `wt switch --create` directly if the alias is absent. Worktrunk's config controls the checkout path and creation hooks.
 
 ## Third-party mods
 

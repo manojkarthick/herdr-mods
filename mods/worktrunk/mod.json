@@ -1,0 +1,17 @@
+{
+  "place": "none",
+  "title": "New Worktrunk worktree",
+  "overlay": {
+    "kind": "dialog",
+    "width": 460,
+    "height": 200
+  },
+  "palette": [
+    {
+      "title": "New Worktrunk worktree",
+      "command": "mod.open",
+      "args": { "name": "worktrunk" },
+      "words": "create git wt new worktrunk worktree branch"
+    }
+  ]
+}
