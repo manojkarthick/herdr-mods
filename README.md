@@ -19,7 +19,7 @@ This installs the [third-party mods](#third-party-mods) at their pinned versions
 | `settings.json` | App settings |
 | `keys.json` | Key bindings, including the keys that open the mods |
 | `programs.json` | Default model and effort for the agent CLIs |
-| `layouts/my-main.json` | Main layout. It places `pr-toggle`, `worktrunk`, `zed` and `recherche` in the tab bar, so install the mods before using it. |
+| `layouts/my-main.json` | Main layout. It places `pr-toggle`, `worktrunk`, `zed` and `recherche` in the tab bar, so install the mods before using it. The Worktree, Zed and History buttons start hidden; turn them on in Settings › Look. Herdr applies the change after a relaunch. |
 
 ## Mods
 

@@ -5,6 +5,47 @@
     "version": "0.1.15"
   },
   "type": "row",
+  "options": {
+    "worktree_button": {
+      "kind": "switch",
+      "label": "Worktree button",
+      "description": "Show the tab-bar button that creates a worktree with Worktrunk.",
+      "default": false,
+      "set": {
+        "off": {
+          "worktrunk": {
+            "hidden": true
+          }
+        }
+      }
+    },
+    "zed_button": {
+      "kind": "switch",
+      "label": "Zed button",
+      "description": "Show the tab-bar button that opens the focused folder in Zed.",
+      "default": false,
+      "set": {
+        "off": {
+          "zed": {
+            "hidden": true
+          }
+        }
+      }
+    },
+    "history_button": {
+      "kind": "switch",
+      "label": "History button",
+      "description": "Show the tab-bar button that searches past agent sessions.",
+      "default": false,
+      "set": {
+        "off": {
+          "recherche": {
+            "hidden": true
+          }
+        }
+      }
+    }
+  },
   "children": [
     {
       "id": "sidebar",
