@@ -9,7 +9,7 @@
   "herdr-t3": {
     "repo": "JinJieBeWater/herdr-t3",
     "track": "main",
-    "commit": "f97686c5acbc8121f836943c24824bf37a78db08",
+    "commit": "c329f3aea8d8c501a9ac93b65fc1d84763ff0f43",
     "install": "scripts/update.sh"
   },
   "cursor-status": {
